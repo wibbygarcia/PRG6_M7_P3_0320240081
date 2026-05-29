@@ -10,6 +10,7 @@ import LoginScreen from "./pages/LoginScreen";
 import HomeScreen from "./pages/HomeScreen";
 import HistoryScreen from "./pages/HistoryScreen";
 import DetailScreen from "./pages/DetailScreen";
+import AboutScreen from "./pages/AboutScreen";
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -61,7 +62,17 @@ function AppTabs() {
                     ),
                 }}
             />
-        </Tab.Navigator>
+            <Tab.Screen
+                name="About"
+                component={AboutScreen}
+                options={{
+                    tabBarLabel: 'Tentang',
+                    tabBarIcon: ({ color }) => (
+                        <MaterialIcons name="person" size={24} color={color} />
+                    ),
+                }}
+            />
+        </Tab.Navigator>    
     );
 }
 
